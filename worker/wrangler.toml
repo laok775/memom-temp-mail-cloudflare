@@ -1,0 +1,15 @@
+# Cloudflare Email Worker -> self-hosted TempFastMail
+name = "temp-mail-email-worker"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+# Public base URL of your TempFastMail instance, no trailing slash.
+INBOX_URL = "https://mail.example.com"
+
+# The shared key is a secret, never put it here:
+#   npx wrangler secret put INBOX_KEY
+# It must equal CREATE_RECEIVED_EMAIL_API_AUTHORIZATION_KEY in the app.
+
+[observability]
+enabled = true

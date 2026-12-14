@@ -1,0 +1,2 @@
+# Copy to .dev.vars for local `wrangler dev` only. Never commit .dev.vars.
+INBOX_KEY=replace-with-the-same-value-as-CREATE_RECEIVED_EMAIL_API_AUTHORIZATION_KEY
